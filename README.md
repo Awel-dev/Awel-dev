@@ -12,7 +12,7 @@ My long-term goal is to become a skilled software engineer and technology entrep
 
 👨‍💻 About Me
 
-- 🎓 2nd-year Electrical & Computer Engineering student at Hawassa University.
+- 🎓 Electrical & Computer Engineering student at Hawassa University.
 - 💻 Focused on backend engineering and full-stack development.
 - 🔧 Building applications with JavaScript, Node.js, and Express.js.
 - 🗄️ Working with relational databases, including MySQL and PostgreSQL.
